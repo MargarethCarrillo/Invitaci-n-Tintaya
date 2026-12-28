@@ -1,138 +1,403 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#214c70">
-  <title>Invitación | Tintaya Vidrios y Aluminios</title>
-  <style>
-    :root { --navy:#214c70; --blue:#6fa9b9; --wine:#801821; --paper:rgba(255,255,255,.96); }
-    * { box-sizing:border-box }
-    html { scroll-behavior:smooth; scroll-snap-type:y mandatory; }
-    body { margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--navy); background:#eef3f6; }
-    .page { position:relative; min-height:100svh; display:grid; place-items:center; overflow:hidden; scroll-snap-align:start; background:#f8fafb; }
-    .art { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; }
-    .content { position:relative; z-index:1; width:min(100%, 760px); min-height:100svh; padding:24px 7vw; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
-    .brand-space { height:17vh; min-height:105px; width:100%; }
-    .eyebrow { font-size:clamp(15px,2.3vw,21px); font-weight:700; letter-spacing:.02em; margin:0 0 16px; }
-    .hero-title { margin:0; color:var(--blue); font-size:clamp(40px,9vw,78px); line-height:.95; font-weight:900; }
-    .intro { font-size:clamp(18px,3vw,27px); line-height:1.35; margin:18px 0; }
-    .data-card { width:100%; background:var(--paper); border-radius:22px; padding:18px 14px; box-shadow:0 8px 30px rgba(25,58,82,.08); margin:16px 0; }
-    .person { font-size:clamp(21px,4vw,32px); font-weight:800; line-height:1.15; text-transform:uppercase; }
-    .company { font-size:clamp(15px,2.7vw,21px); line-height:1.35; margin-top:9px; }
-    .thanks { font-size:clamp(18px,3.3vw,26px); line-height:1.35; margin:14px 0; }
-    .stats { display:grid; grid-template-columns:1fr 1fr; width:100%; gap:0; margin:16px 0; }
-    .stat { padding:8px 12px; }
-    .stat + .stat { border-left:2px solid var(--navy); }
-    .number { display:block; color:var(--blue); font-weight:900; font-size:clamp(48px,10vw,76px); line-height:1; }
-    .stat-label { display:block; font-weight:700; font-size:clamp(16px,2.7vw,21px); margin-top:12px; }
-    .stat-sub { display:block; font-size:clamp(15px,2.5vw,20px); margin-top:4px; }
-    .product { border-top:2px solid var(--navy); width:100%; padding-top:20px; font-size:clamp(19px,3.5vw,27px); line-height:1.3; }
-    .product strong { display:block; color:var(--blue); font-size:1.12em; text-transform:uppercase; }
-    .cta { display:inline-flex; justify-content:center; align-items:center; min-width:min(82%,330px); min-height:78px; padding:18px 26px; border:0; border-radius:28px; background:var(--wine); color:white; text-decoration:none; font-size:clamp(19px,3.2vw,27px); margin-top:24px; box-shadow:0 8px 20px rgba(80,15,22,.14); }
-    .event-title { color:var(--blue); font-size:clamp(37px,8vw,67px); font-weight:900; line-height:.98; margin:0 0 14px; }
-    .event-details { width:100%; background:rgba(255,255,255,.94); border-radius:18px; padding:18px 12px; margin-top:12px; }
-    .detail { margin:12px 0; font-size:clamp(17px,3vw,24px); line-height:1.25; }
-    .detail b { display:block; color:var(--blue); margin-bottom:3px; }
-    .fineprint { font-size:clamp(16px,2.8vw,22px); line-height:1.35; margin-top:16px; }
-    .nav-hint { position:absolute; z-index:2; bottom:10px; color:#214c70; background:rgba(255,255,255,.8); border-radius:20px; padding:6px 12px; font-size:12px; }
-    @media (min-width:700px) {
-      .page { min-height:100svh; }
-      .content { padding:28px 52px; }
-      .brand-space { height:15vh; }
-    }
-    @media (max-height:700px) {
-      .content { padding-top:12px; padding-bottom:30px; }
-      .brand-space { height:10vh; min-height:65px; }
-      .data-card { padding:12px; margin:8px 0; }
-      .cta { min-height:60px; margin-top:12px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inauguración de nuestra nueva sede | TINTAYA Vidrios y Aluminios</title>
+<meta name="description" content="Acompáñanos a celebrar la inauguración de nuestra nueva sede.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#eef3f7">
+
+<!-- ╔══════════════════════════════════════════════════════════════════╗
+     ║ PASO 1. Vista previa de WhatsApp                                 ║
+     ║ Reemplaza https://TU-USUARIO.github.io/TU-REPOSITORIO por la     ║
+     ║ dirección real (aparece 2 veces). WhatsApp exige la URL completa.║
+     ╚══════════════════════════════════════════════════════════════════╝ -->
+<meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/assets/og-logo.jpg">
+<meta name="twitter:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/assets/og-logo.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de TINTAYA Vidrios y Aluminios">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="TINTAYA Vidrios y Aluminios">
+<meta property="og:title" content="Estás invitado | Inauguración de nuestra nueva sede">
+<meta property="og:description" content="Acompáñanos a celebrar. Gracias por ser parte de nuestra historia.">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/fondo.jpg">
+
+<style>
+@font-face{font-family:Montserrat;font-weight:100 900;font-display:swap;src:url(assets/fonts/montserrat-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:Montserrat;font-weight:100 900;font-display:swap;src:url(assets/fonts/montserrat-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0}
+
+/* El diseño mide 900 × 1600. --u es "1 px del diseño": todo se escala con él. */
+:root{
+  --u:min(calc(100vw / 900), calc(100vh / 1600));
+  --azul:#204c73; --azul-panel:#204c73; --linea:#1f416a;
+  --celeste:#6ba5bb; --titulo:#618f9e; --guinda:#75161c;
+  --suave:cubic-bezier(.22,.8,.24,1);
+}
+@supports (height:100dvh){:root{--u:min(calc(100vw / 900), calc(100dvh / 1600))}}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{background:#dfe7ee;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color:var(--azul);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased}
+
+/* Computadora: tarjeta vertical centrada sobre el mismo fondo, difuminado */
+.ambiente{position:fixed;inset:0;background:radial-gradient(70% 90% at 100% 0,#b3cbdc,transparent),radial-gradient(60% 80% at 0 100%,#a9bccd,transparent),#dde6ee}
+.invitacion{position:fixed;left:50%;top:50%;width:calc(900*var(--u));height:calc(1600*var(--u));transform:translate(-50%,-50%);overflow:hidden;touch-action:pan-y pinch-zoom;box-shadow:0 0 calc(70*var(--u)) rgba(20,48,78,.24)}
+.fondo{position:absolute;inset:0;background:#fff url(assets/fondo.jpg) left center/cover}
+
+/* Celular: el fondo llena la pantalla y el contenido conserva su proporción 9:16 */
+@media (max-aspect-ratio:7/10){
+  .ambiente{background:#fff url(assets/fondo.jpg) left center/cover}
+  .fondo{display:none}
+  .invitacion{box-shadow:none;overflow:visible}
+}
+
+/* ── Pantallas ── */
+.cara{position:absolute;inset:0;visibility:hidden;outline:0;transition:visibility 0s .6s}
+.cara.activa{visibility:visible;transition-delay:0s}
+.cara>*,.logo{position:absolute}
+.logo{left:calc(357.5*var(--u));top:calc(134.5*var(--u));width:calc(186.5*var(--u));height:auto;z-index:2;-webkit-user-drag:none}
+
+/* Cada línea se ubica por su línea base (--b), centro (--x) y tamaño (--s), en px del diseño */
+.t{--x:450;--s:33;--k:1;left:calc(var(--x)*var(--u));top:calc((var(--b) + .5 - .8585*var(--s)*var(--k))*var(--u));font-size:calc(var(--s)*var(--k)*var(--u));line-height:1;letter-spacing:-.014em;font-weight:400;white-space:nowrap;translate:-50% 0}
+.n{font-weight:700}
+.t b{font-weight:700}
+.celeste{color:var(--celeste)}
+.may{text-transform:uppercase}
+.linea{height:max(1px,calc(3*var(--u)));background:var(--linea);left:calc(119*var(--u));width:calc(662*var(--u));transform-origin:center}
+.vertical{width:max(1px,calc(3*var(--u)));height:calc(220*var(--u));left:calc(448.5*var(--u));top:calc(867*var(--u));background:var(--linea)}
+.titular{color:var(--titulo)}
+.titular svg{display:block;width:100%;height:auto;overflow:visible}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.boton{left:calc(251.5*var(--u));top:calc(1356.5*var(--u));width:calc(397*var(--u));height:calc(131*var(--u));border:0;border-radius:calc(28*var(--u));background:var(--guinda);color:#fff;font:400 calc(33*var(--u))/1 Montserrat,"Segoe UI",Arial,sans-serif;letter-spacing:-.018em;display:flex;align-items:center;justify-content:center;padding-bottom:calc(5*var(--u));text-decoration:none;cursor:pointer;overflow:hidden}
+.boton::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-45%;width:28%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transform:skewX(-18deg);opacity:0}
+.activa .boton::after{animation:brillo 4.5s 1.8s infinite}
+@keyframes brillo{0%{left:-45%;opacity:1}22%{left:125%;opacity:1}23%,100%{left:125%;opacity:0}}
+@media (hover:hover){.boton:hover{filter:brightness(1.18)}}
+.boton:active{filter:brightness(.88)}
+.boton:focus-visible{outline:max(2px,calc(5*var(--u))) solid var(--celeste);outline-offset:calc(6*var(--u))}
+
+/* Pantalla 1 · Lo que construimos */
+.panel{left:calc(95*var(--u));top:calc(458*var(--u));width:calc(711*var(--u));height:calc(225*var(--u));border-radius:calc(38*var(--u));background:var(--azul-panel);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(10*var(--u));padding:calc(1*var(--u)) calc(40*var(--u)) 0;text-align:center}
+.panel .nombre{--k:1;font-size:calc(43*var(--k)*var(--u));font-weight:700;line-height:1.219;white-space:nowrap;letter-spacing:.012em}
+.panel .empresa{--k:1;font-size:calc(25.2*var(--k)*var(--u));font-weight:400;line-height:1.375;letter-spacing:0;white-space:pre}
+.producto{--k:1;left:calc(110*var(--u));width:calc(680*var(--u));top:calc(1191.5*var(--u));font-size:calc(41.4*var(--k)*var(--u));line-height:1.15;font-weight:700;letter-spacing:-.024em;text-align:center;text-wrap:balance;color:var(--celeste)}
+[hidden]{display:none!important}
+.sin-vertical .vertical{display:none}
+.solo .dato{--x:450!important}
+.sin-datos .dato,.sin-datos .vertical,.sin-producto .fav{display:none}
+
+/* Pantalla 2 · Nueva sede */
+.c2{--azul:#033f61;--linea:#16456b;--titulo:#4390a0;--guinda:#890d17;color:var(--azul)}
+.c2 .t{letter-spacing:-.019em}
+.edificio{left:calc(147*var(--u));top:calc(560*var(--u));width:calc(610*var(--u));height:auto;-webkit-user-drag:none}
+.empresa2{--k:1;left:calc(80*var(--u));width:calc(740*var(--u));top:calc(1140*var(--u));height:calc(37*var(--u));display:flex;align-items:center;justify-content:center;text-align:center;font-size:calc(29*var(--k)*var(--u));font-weight:390;letter-spacing:-.01em;line-height:1.12}
+.empresa2 span{white-space:nowrap}
+.empresa2.dos span{white-space:pre-line;text-wrap:balance}
+
+/* ── Movimiento ── */
+.a{opacity:0;transition:opacity .42s ease,transform .5s var(--suave),clip-path .5s var(--suave)}
+.cara .a{transform:translate3d(calc(110*var(--u)),0,0)}
+.cara.vista .a{transform:translate3d(calc(-110*var(--u)),0,0)}
+.cara.activa .a{opacity:1;transform:none;transition:opacity .75s ease,transform .95s var(--suave),clip-path 1.2s var(--suave);transition-delay:calc(.1s + var(--i,0)*.07s)}
+.cara .linea.a,.cara.vista .linea.a{transform:scaleX(0)}
+.cara .vertical.a,.cara.vista .vertical.a{transform:scaleY(0)}
+.cara.activa .linea.a,.cara.activa .vertical.a{transform:none}
+.cara .edificio.a{transform:translate3d(0,calc(70*var(--u)),0) scale(.97);clip-path:inset(100% 0 0 0)}
+.cara.vista .edificio.a{transform:translate3d(calc(-110*var(--u)),0,0);clip-path:inset(0)}
+.cara.activa .edificio.a{transform:none;clip-path:inset(0)}
+.logo{opacity:0;transition:opacity .9s ease}
+.listo .logo{opacity:1}
+/* Reflejo de vidrio que cruza la invitación en cada cambio */
+.reflejo{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+.reflejo i{position:absolute;top:-10%;bottom:-10%;left:-70%;width:55%;opacity:0;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.75) 45%,rgba(160,200,222,.4) 70%,rgba(255,255,255,0));transform:skewX(-14deg)}
+.reflejo.cruza i{animation:cruza .95s cubic-bezier(.45,.05,.35,1)}
+.reflejo.cruza.atras i{animation-direction:reverse}
+@keyframes cruza{0%{left:-70%;opacity:1}100%{left:120%;opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .cara .a,.cara.vista .a,.cara .edificio.a,.cara.vista .edificio.a{transform:none!important;clip-path:none!important;transition:opacity .3s!important;transition-delay:0s!important}
+  .boton::after,.reflejo i{animation:none!important}
+}
+</style>
+<noscript><style>.c1{visibility:visible!important}.c1 .a,.logo{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-  <!-- Pantalla 1: presentación y datos del cliente -->
-  <section class="page" aria-label="Presentación">
-    <img class="art" src="assets/cara-1.webp" alt="">
-    <main class="content">
-      <div class="brand-space" aria-hidden="true"></div>
-      <p class="eyebrow">INAUGURACIÓN - 2026</p>
-      <h1 class="hero-title">NUEVA SEDE</h1>
-      <div style="height:23vh;min-height:130px" aria-hidden="true"></div>
-      <div class="data-card">
-        <div class="person" data-field="nombre">NOMBRE DEL CLIENTE</div>
-        <div class="company" data-field="empresa">NOMBRE DE LA EMPRESA</div>
-      </div>
-      <p class="thanks"><b>Gracias por confiar en nosotros</b><br>este nuevo comienzo también es tuyo</p>
-      <a class="cta" href="#historia">Celebremos juntos</a>
-    </main>
+<div class="ambiente" aria-hidden="true"></div>
+
+<main class="invitacion" id="invitacion">
+  <div class="fondo" aria-hidden="true"></div>
+  <img class="logo" src="assets/logo.webp" width="720" height="603" alt="TINTAYA Vidrios y Aluminios" draggable="false">
+
+  <!-- ═════ Pantalla 1: lo que construimos juntos ═════ -->
+  <section class="cara c1" tabindex="-1" aria-label="Lo que construimos juntos">
+    <h1 class="t n a" style="--b:405.5;--s:28.6;--i:0;letter-spacing:-.015em">LO QUE CONSTRUIMOS JUNTOS ESTE <span data-v="anio"></span></h1>
+    <div class="panel a" style="--i:1">
+      <p class="nombre may" data-v="nombre" data-ajuste="631"></p>
+      <p class="empresa may" data-v="empresaLineas"></p>
+    </div>
+    <p class="t a" style="--b:752;--i:2">Tu confianza ha sido parte de</p>
+    <p class="t n a" style="--b:793;--i:2">nuestro crecimiento</p>
+
+    <p class="t n a dato d-anios celeste" style="--b:954.5;--s:95;--x:312;--i:3;letter-spacing:-.045em" data-cuenta="anios"></p>
+    <p class="t n a dato d-anios" style="--b:1018;--s:24.5;--x:315;--i:4;letter-spacing:-.018em" data-v="etiquetaAnios"></p>
+    <p class="t a dato d-anios" style="--b:1051.5;--s:24.8;--x:315;--i:4;letter-spacing:-.025em" data-v="desdeTexto"></p>
+    <div class="vertical a" style="--i:3"></div>
+    <p class="t n a dato d-pedidos celeste" style="--b:954.5;--s:95;--x:576;--i:4;letter-spacing:-.045em" data-cuenta="pedidos"></p>
+    <p class="t n a dato d-pedidos" style="--b:1018;--s:24.5;--x:579;--i:5;letter-spacing:-.018em" data-v="etiquetaPedidos"></p>
+    <p class="t a dato d-pedidos" style="--b:1051.5;--s:24.8;--x:579;--i:5;letter-spacing:-.025em" data-v="etiquetaRealizados"></p>
+
+    <div class="linea a" style="top:calc(1120*var(--u));--i:5"></div>
+    <p class="t a fav" style="--b:1184.8;--i:6" data-v="etiquetaProducto"></p>
+    <p class="producto may a fav" style="--i:6" data-v="producto"></p>
+    <button class="boton a" type="button" data-ir="1" style="--i:8">Una nueva sede</button>
   </section>
 
-  <!-- Pantalla 2: resumen de la relación comercial -->
-  <section class="page" id="historia" aria-label="Nuestra historia juntos">
-    <img class="art" src="assets/cara-2.webp" alt="">
-    <main class="content">
-      <div class="brand-space" aria-hidden="true"></div>
-      <p class="eyebrow">LO QUE CONSTRUIMOS JUNTOS ESTE 2026</p>
-      <div class="data-card">
-        <div class="person" data-field="nombre">NOMBRE DEL CLIENTE</div>
-        <div class="company" data-field="empresa">NOMBRE DE LA EMPRESA</div>
-      </div>
-      <p class="intro">Tu confianza ha sido parte de<br><b>nuestro crecimiento</b></p>
-      <div class="stats">
-        <div class="stat"><span class="number" data-field="anios">4</span><span class="stat-label">años juntos</span><span class="stat-sub">Desde <span data-field="desde">2022</span></span></div>
-        <div class="stat"><span class="number" data-field="pedidos">35</span><span class="stat-label">pedidos</span><span class="stat-sub">realizados</span></div>
-      </div>
-      <div class="product">Tu producto favorito<strong data-field="producto">VIDRIO TEMPLADO</strong></div>
-      <a class="cta" href="#invitacion">Una nueva sede</a>
-    </main>
+  <!-- ═════ Pantalla 2: nueva sede ═════ -->
+  <section class="cara c2" tabindex="-1" aria-label="Nueva sede">
+    <p class="t a" style="--b:375;--s:32;--i:0;letter-spacing:0">INAUGURACIÓN - <span data-v="anioInauguracion"></span></p>
+    <h1 class="titular a" style="left:calc(132*var(--u));top:calc(394*var(--u));width:calc(640*var(--u));--i:1"><span class="sr">Nueva sede</span><svg viewBox="0 0 640 128" aria-hidden="true" focusable="false"><g transform="translate(0 7.00) scale(0.3333)" fill="currentColor" fill-rule="evenodd"><path transform="translate(15.0)" d="M0 0H75L125 148V0H199V344H120L75 196V344H0Z"/><path transform="translate(241.0)" d="M0 0H88L90 262C90 284 92 294 102 294S116 284 116 262V0H205V240C205 276 204 292 196 306C180 336 146 352 103 352S28 336 10 306C1 292 0 276 0 240Z"/><path transform="translate(469.0)" d="M0 0H150V68H90V134H146V200H90V274H155V344H0Z"/><path transform="translate(617.0)" d="M0 0H96L120 226L142 0H235L189 344H56Z"/><path transform="translate(831.0)" d="M46 0H175L228 344H136L131 282H98L93 344H0ZM114 82L97 220H130Z"/><path transform="translate(1122.0)" d="M198 104H114L113 68C112 54 108 50 99 50C90 50 84 60 84 78C84 94 88 104 98 114C114 128 160 150 182 174C199 193 206 218 206 251C206 292 202 312 186 328C169 344 140 352 107 352C72 352 43 343 24 327C8 312 3 290 3 246V219H86L87 270C88 288 91 294 102 294C113 294 120 285 120 265C120 244 117 231 106 221C92 208 42 183 22 159C6 140 0 116 0 87C0 52 6 32 22 18C40 1 68 -8 100 -8C133 -8 160 1 178 17C194 31 198 50 198 84Z"/><path transform="translate(1347.0)" d="M0 0H150V68H90V134H146V200H90V274H155V344H0Z"/><path transform="translate(1517.0)" d="M0 0H90C150 0 176 4 193 24C207 42 208 66 208 170C208 274 207 304 196 320C182 339 160 344 104 344H0ZM90 57V287C110 287 117 280 117 260V86C117 66 112 57 90 57Z"/><path transform="translate(1749.0)" d="M0 0H150V68H90V134H146V200H90V274H155V344H0Z"/></g></svg></h1>
+    <img class="edificio a" src="assets/edificio.webp" width="732" height="630" alt="Fachada de la nueva sede de TINTAYA" draggable="false" style="--i:2">
+    <p class="t n a may" style="--b:1117.8;--s:45.8;--i:5;letter-spacing:.013em" data-v="nombre" data-ajuste="720"></p>
+    <p class="empresa2 may a" style="--i:6"><span data-v="empresa"></span></p>
+    <div class="linea a" style="top:calc(1203.5*var(--u));--i:6"></div>
+    <p class="t n a" style="--b:1263;--i:7">Gracias por confiar en nosotros</p>
+    <p class="t a" style="--b:1305;--i:7">este nuevo comienzo también es tuyo</p>
+    <button class="boton a" type="button" data-ir="2" style="--i:9">Celebremos juntos</button>
   </section>
 
-  <!-- Pantalla 3: invitación y confirmación -->
-  <section class="page" id="invitacion" aria-label="Invitación">
-    <img class="art" src="assets/cara-3.webp" alt="">
-    <main class="content">
-      <div class="brand-space" aria-hidden="true"></div>
-      <p class="eyebrow">ESTÁS INVITADO</p>
-      <div class="event-title">CEREMONIA DE<br>INAUGURACIÓN</div>
-      <p class="intro">Acompáñanos a celebrar<br>nuestra nueva sede</p>
-      <div class="event-details">
-        <div class="detail"><b>FECHA</b>Sábado 09 de enero</div>
-        <div class="detail"><b>HORA</b>4:00 PM.</div>
-        <div class="detail"><b>LUGAR</b>Calle Dos de Mayo N°709</div>
-      </div>
-      <p class="fineprint">Gracias por ser parte de nuestra historia<br>Si es <b>TINTAYA</b> es calidad</p>
-      <a class="cta" id="rsvp" href="#">Confirmar asistencia</a>
-    </main>
+  <!-- ═════ Pantalla 3: invitación y confirmación ═════ -->
+  <section class="cara c3" tabindex="-1" aria-label="Ceremonia de inauguración">
+    <p class="t n a" style="--b:384.3;--x:446;--i:0;letter-spacing:-.017em">ESTÁS INVITADO</p>
+    <h1>
+      <span class="t a titular" style="position:absolute;--b:470;--x:446;--s:56.5;--i:1;letter-spacing:-.021em">CEREMONIA DE</span>
+      <span class="titular a" style="position:absolute;left:calc(126*var(--u));top:calc(472*var(--u));width:calc(644*var(--u));--i:2"><span class="sr"> Inauguración</span><svg viewBox="0 0 644 118" aria-hidden="true" focusable="false"><g transform="translate(0 21.33) scale(0.2607)" fill="currentColor" fill-rule="evenodd"><path transform="translate(14.1)" d="M0 0H89V344H0Z"/><path transform="translate(125.3)" d="M0 0H75L125 148V0H199V344H120L75 196V344H0Z"/><path transform="translate(333.8)" d="M46 0H175L228 344H136L131 282H98L93 344H0ZM114 82L97 220H130Z"/><path transform="translate(560.1)" d="M0 0H88L90 262C90 284 92 294 102 294S116 284 116 262V0H205V240C205 276 204 292 196 306C180 336 146 352 103 352S28 336 10 306C1 292 0 276 0 240Z"/><path transform="translate(785.2)" d="M207 127H119L118 72C118 56 113 51 104 51C94 51 90 57 90 72V266C90 285 94 293 104 293C115 293 120 285 120 268V211H104V160H207V344H152L143 325C130 344 112 352 88 352C58 352 28 336 13 312C1 292 0 270 0 232V112C0 62 4 44 22 24C40 3 70 -8 104 -8C142 -8 170 2 188 22C204 40 207 62 207 110Z"/><path transform="translate(1016.7)" d="M0 0H88L90 262C90 284 92 294 102 294S116 284 116 262V0H205V240C205 276 204 292 196 306C180 336 146 352 103 352S28 336 10 306C1 292 0 276 0 240Z"/><path transform="translate(1245.6)" d="M0 0H96C144 2 162 4 178 18C194 34 198 50 198 94C198 140 190 152 156 164C190 174 198 186 198 232V344H116V222C116 196 112 189 88 189V344H0ZM88 57V133C110 133 116 126 116 104V86C116 66 112 57 88 57Z"/><path transform="translate(1448.9)" d="M46 0H175L228 344H136L131 282H98L93 344H0ZM114 82L97 220H130Z"/><path transform="translate(1674.0)" d="M211 150H123L121 72C121 56 116 51 106 51C95 51 90 57 90 72V268C90 286 95 293 106 293C117 293 122 286 122 266V205H211V234C211 278 207 298 190 318C172 340 142 352 107 352C68 352 38 340 20 318C3 296 0 278 0 226V118C0 64 3 46 20 26C38 3 68 -8 106 -8C144 -8 174 3 192 24C208 44 211 64 211 112Z"/><path transform="translate(1906.7)" d="M0 0H89V344H0Z"/><path transform="translate(2019.2)" d="M103 -8C142 -8 170 4 188 26C204 46 206 66 206 118V226C206 278 204 298 188 318C170 340 142 352 103 352S36 340 18 318C2 298 0 278 0 226V118C0 66 2 46 18 26C36 4 64 -8 103 -8ZM103 51C94 51 91 57 91 74V270C91 287 94 293 103 293S116 287 116 270V74C116 57 112 51 103 51ZM63 -11L97 -66H170L106 -11Z"/><path transform="translate(2248.1)" d="M0 0H75L125 148V0H199V344H120L75 196V344H0Z"/></g></svg></span>
+    </h1>
+    <p class="t a" style="--b:653.2;--x:447;--i:3">Acompáñanos a celebrar</p>
+    <p class="t a" style="--b:695;--x:447;--i:3">nuestra nueva sede</p>
+    <div class="linea a" style="top:calc(742*var(--u));left:calc(117*var(--u));--i:4"></div>
+    <p class="t n a celeste" style="--b:808.3;--x:447;--i:4;letter-spacing:-.018em">FECHA</p>
+    <p class="t a" style="--b:846.3;--x:447;--i:4" data-v="fecha" data-ajuste="700"></p>
+    <p class="t n a celeste" style="--b:923;--x:447;--i:5;letter-spacing:-.018em">HORA</p>
+    <p class="t a" style="--b:961.5;--x:447;--i:5" data-v="hora" data-ajuste="700"></p>
+    <p class="t n a celeste" style="--b:1039;--x:447;--i:6;letter-spacing:-.018em">LUGAR</p>
+    <p class="t a" style="--b:1077.5;--x:447;--i:6" data-v="lugar" data-ajuste="720"></p>
+    <div class="linea a" style="top:calc(1136*var(--u));left:calc(117*var(--u));--i:7"></div>
+    <p class="t a" style="--b:1202.3;--x:446;--i:7">Gracias por ser parte de nuestra historia</p>
+    <p class="t a" style="--b:1273.6;--x:446;--i:8">Si es <b>TINTAYA</b> es calidad</p>
+    <a class="boton a" id="confirmar" href="https://wa.me/" target="_blank" rel="noopener noreferrer" style="--i:9">Confirmar asistencia</a>
   </section>
+  <div class="reflejo" id="reflejo" aria-hidden="true"><i></i></div>
+</main>
 
-  <script>
-    // Personalización por URL:
-    // ?nombre=Miguel%20Rosas&empresa=San%20Isidro&anios=4&pedidos=35&producto=Vidrio%20templado
-    // Opcional: &desde=2022&confirmar=https%3A%2F%2Fejemplo.com%2Frsvp
-    const params = new URLSearchParams(window.location.search);
-    const defaults = {
-      nombre: "MIGUEL ROSAS VALDIVIA",
-      empresa: "IMPORTACIONES Y SERVICIOS SAN ISIDRO E.I.R.L.",
-      anios: "4",
-      pedidos: "35",
-      producto: "VIDRIO TEMPLADO",
-      desde: String(new Date().getFullYear() - 4)
-    };
-    const value = key => params.get(key) ?? defaults[key];
-    document.querySelectorAll("[data-field]").forEach(el => {
-      const key = el.dataset.field;
-      el.textContent = value(key);
+<script>
+/* ╔══════════════════════════════════════════════════════════════════╗
+   ║ PASO 2. Configuración general                                    ║
+   ╚══════════════════════════════════════════════════════════════════╝ */
+const CONFIG = {
+  // Número que recibe las confirmaciones, con código de país. Ej.: '51987654321'
+  whatsapp: '',
+
+  // Mensaje de confirmación. Lo escrito entre [ ] se omite si falta el dato.
+  mensaje: '¡Hola! Confirmo mi asistencia a la ceremonia de inauguración de la nueva sede de TINTAYA.\n[\nNombre: *{nombre}*][\nEmpresa: *{empresa}*]\nFecha: {fecha}\nHora: {hora}\nLugar: {lugar}',
+
+  // Datos del evento (también se pueden cambiar por URL)
+  evento: {
+    fecha: 'Sábado 09 de enero',
+    hora: '4:00 PM.',
+    lugar: 'Calle Dos de Mayo N°709',
+    anio: '2026',
+    inauguracion: '2027'
+  },
+
+  // Se muestra cuando el enlace no trae ningún dato del cliente
+  vacio: {
+    nombre: '----------',
+    empresa: '----------',
+    desde: '0',
+    anios: '0',
+    pedidos: '0',
+    producto: '----------'
+  },
+  sinNombre: '----------'
+};
+
+(() => {
+  'use strict';
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const raiz = document.getElementById('invitacion');
+
+  /* ── Lectura de la URL ── */
+  const llano = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const ALIAS = { ano: 'anio', anos: 'anios', productos: 'producto', cliente: 'nombre', telefono: 'wa', whatsapp: 'wa' };
+  const url = {};
+  new URLSearchParams(location.search).forEach((v, k) => {
+    k = llano(k).trim(); k = ALIAS[k] || k;
+    v = v.trim();
+    if (v) url[k] = v;
+  });
+  const personales = ['nombre', 'empresa', 'desde', 'anios', 'pedidos', 'producto'];
+  const base = personales.some(k => url[k]) ? {} : CONFIG.vacio;
+  const d = { ...CONFIG.evento, ...base, ...url };
+
+  const anio = parseInt(d.anio, 10), desde = parseInt(d.desde, 10);
+  if (!d.anios && desde && anio >= desde) d.anios = String(Math.max(1, anio - desde));
+  d.nombre = d.nombre || CONFIG.sinNombre;
+  const uno = v => String(v).trim() === '1';
+  const lineas = (d.empresa || '').split('|').map(s => s.trim()).filter(Boolean);
+  // Empresa en dos líneas (la primera más larga), salvo que el enlace marque el corte con "|"
+  let enPanel = lineas;
+  if (lineas.length === 1 && lineas[0].length > 26) {
+    const p = lineas[0].split(/\s+/);
+    for (let i = 1; i < p.length; i++) {
+      const a = p.slice(0, i).join(' '), b = p.slice(i).join(' ');
+      if (a.length >= b.length) { enPanel = [a, b]; break; }
+    }
+  }
+  const productos = (d.producto || '').split(/[,|]/).map(s => s.trim()).filter(Boolean);
+
+  const v = {
+    anio: d.anio, nombre: d.nombre,
+    empresa: lineas.join(' '), empresaLineas: enPanel.join('\n'),
+    etiquetaAnios: uno(d.anios) ? 'año juntos' : 'años juntos',
+    desdeTexto: d.desde ? 'Desde ' + d.desde : '',
+    etiquetaPedidos: uno(d.pedidos) ? 'pedido' : 'pedidos',
+    etiquetaRealizados: uno(d.pedidos) ? 'realizado' : 'realizados',
+    etiquetaProducto: productos.length > 1 ? 'Tus productos favoritos' : 'Tu producto favorito',
+    producto: productos.map(p => p.length < 26 ? p.replace(/ /g, '\u00a0') : p).join(', '),
+    anioInauguracion: d.inauguracion, fecha: d.fecha, hora: d.hora, lugar: d.lugar
+  };
+  $$('[data-v]').forEach(e => { e.textContent = v[e.dataset.v] || ''; });
+  $$('[data-cuenta]').forEach(e => { e.textContent = d[e.dataset.cuenta] || ''; });
+
+  /* Si falta un dato, su bloque se oculta y el resto se vuelve a centrar */
+  const c1 = raiz.querySelector('.c1');
+  $$('.d-anios').forEach(e => { e.hidden = !d.anios; });
+  $$('.d-pedidos').forEach(e => { e.hidden = !d.pedidos; });
+  if (!d.anios || !d.pedidos) c1.classList.add('solo', 'sin-vertical');
+  if (!d.anios && !d.pedidos) c1.classList.add('sin-datos');
+  if (!productos.length) c1.classList.add('sin-producto');
+
+  /* ── WhatsApp ── */
+  let numero = (url.wa || CONFIG.whatsapp).replace(/\D/g, '');
+  if (/^9\d{8}$/.test(numero)) numero = '51' + numero;           // celular peruano sin código de país
+  // Los guiones y ceros de relleno no se envían en el mensaje
+  const datos = { ...CONFIG.evento, ...url, desde: url.desde, anios: url.anios || (url.desde && d.anios), empresa: url.empresa && v.empresa, producto: url.producto && productos.join(', '), fecha: d.fecha, hora: d.hora.replace(/\.$/, '') };
+  const poner = t => t.replace(/\{(\w+)\}/g, (_, k) => datos[llano(k)] || '');
+  const mensaje = poner((url.mensaje || CONFIG.mensaje)
+    .replace(/\[([^\[\]]*)\]/g, (_, t) => [...t.matchAll(/\{(\w+)\}/g)].every(m => datos[llano(m[1])]) ? t : ''));
+  document.getElementById('confirmar').href = 'https://wa.me/' + numero + '?text=' + encodeURIComponent(mensaje);
+  if (!numero) console.warn('Falta el número: complétalo en CONFIG.whatsapp o con ?wa=51987654321');
+
+  /* ── Textos largos: se reducen hasta caber en su espacio ── */
+  function ajustar() {
+    const u = raiz.offsetWidth / 900;
+    $$('[data-ajuste]').forEach(e => {
+      e.style.setProperty('--k', 1);
+      const w = e.scrollWidth, max = e.dataset.ajuste * u;
+      if (w > max) e.style.setProperty('--k', (max / w * .995).toFixed(4));
     });
+    const bajar = (e, cabe) => { for (let k = 1; k >= .4; k -= .03) { e.style.setProperty('--k', k); if (cabe()) return; } };
+    const emp = raiz.querySelector('.panel .empresa');
+    bajar(emp, () => emp.offsetHeight <= 72 * u && emp.offsetWidth <= 640 * u);
+    const pro = raiz.querySelector('.producto');
+    bajar(pro, () => pro.offsetHeight <= 100 * u && pro.scrollWidth <= pro.offsetWidth + 1);
+    const e2 = raiz.querySelector('.empresa2'), s2 = e2.firstElementChild;
+    e2.classList.remove('dos'); e2.style.setProperty('--k', 1);
+    const k = 735 * u / s2.offsetWidth;
+    if (k < .72) { e2.classList.add('dos'); bajar(e2, () => s2.offsetHeight <= 50 * u && s2.offsetWidth <= 741 * u); }
+    else if (k < 1) e2.style.setProperty('--k', k);
+  }
 
-    // El enlace de confirmación conserva los datos del invitado.
-    // Si se envía ?confirmar=https://..., se usa esa URL como destino.
-    const rsvpBase = params.get("confirmar") || (window.location.origin + window.location.pathname);
-    const rsvpUrl = new URL(rsvpBase, window.location.href);
-    ["nombre", "empresa", "anios", "pedidos", "producto", "desde"].forEach(key => {
-      rsvpUrl.searchParams.set(key, value(key));
+  /* ── Navegación entre pantallas ── */
+  const caras = $$('.cara'), reflejo = document.getElementById('reflejo');
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let actual = -1, turno = 0;
+
+  function contar(cara) {
+    const yo = ++turno;
+    $$('[data-cuenta]', cara).forEach(e => {
+      const txt = d[e.dataset.cuenta] || '', fin = /^\d{1,6}$/.test(txt) ? +txt : 0;
+      if (!fin || quieto) { e.textContent = txt; return; }
+      const t0 = performance.now() + 450;
+      e.textContent = '0';
+      (function paso(t) {
+        if (yo !== turno) { e.textContent = txt; return; }
+        const p = Math.min(1, Math.max(0, (t - t0) / 1300));
+        e.textContent = p < 1 ? Math.round(fin * (1 - Math.pow(1 - p, 3))) : txt;
+        if (p < 1) requestAnimationFrame(paso);
+      })(performance.now());
     });
-    rsvpUrl.searchParams.set("respuesta", "confirmar");
-    document.getElementById("rsvp").href = rsvpUrl.toString();
-  </script>
+  }
+  function mostrar(i) {
+    if (i === actual || !caras[i]) return;
+    const inicio = actual < 0, atras = i < actual;
+    caras.forEach((c, n) => {
+      c.classList.toggle('activa', n === i);
+      c.classList.toggle('vista', n < i);
+      c.inert = n !== i;
+    });
+    if (!inicio) {
+      reflejo.className = 'reflejo'; void reflejo.offsetWidth;
+      reflejo.className = 'reflejo cruza' + (atras ? ' atras' : '');
+      caras[i].focus({ preventScroll: true });
+    }
+    actual = i;
+    if (i === 0) contar(caras[0]);
+  }
+  /* El botón "atrás" del celular regresa a la pantalla anterior */
+  let historial = true;
+  function avanzar(i) {
+    if (i >= caras.length || i === actual) return;
+    try { history.pushState({ i }, ''); } catch (e) { historial = false; }
+    mostrar(i);
+  }
+  function volver() {
+    if (actual <= 0) return;
+    if (historial) history.back(); else mostrar(actual - 1);
+  }
+  addEventListener('popstate', e => mostrar(e.state && e.state.i || 0));
+  $$('[data-ir]').forEach(b => b.addEventListener('click', () => avanzar(+b.dataset.ir)));
+  addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === 'ArrowRight') avanzar(actual + 1);
+    if (e.key === 'ArrowLeft') volver();
+  });
+
+  /* Deslizar con el dedo o arrastrar con el mouse */
+  let p0 = null, arrastro = false;
+  addEventListener('pointerdown', e => { p0 = e.isPrimary ? { x: e.clientX, y: e.clientY } : null; arrastro = false; });
+  addEventListener('pointercancel', () => { p0 = null; });
+  addEventListener('pointerup', e => {
+    if (!p0 || !e.isPrimary) return;
+    const dx = e.clientX - p0.x, dy = e.clientY - p0.y; p0 = null;
+    if (Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    arrastro = true; setTimeout(() => { arrastro = false; }, 50);
+    dx < 0 ? avanzar(actual + 1) : volver();
+  });
+  addEventListener('click', e => { if (arrastro) { e.preventDefault(); e.stopPropagation(); } }, true);
+  addEventListener('dragstart', e => e.preventDefault());
+
+  /* ── Inicio ── */
+  let rz; addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(ajustar); });
+  const guardada = history.state && history.state.i || 0;
+  const fuentes = document.fonts ? document.fonts.ready : Promise.resolve();
+  Promise.race([fuentes, new Promise(r => setTimeout(r, 1500))]).then(() => {
+    ajustar();
+    requestAnimationFrame(() => { document.body.classList.add('listo'); mostrar(guardada); });
+  });
+  fuentes.then(ajustar);
+})();
+</script>
 </body>
 </html>
