@@ -219,19 +219,20 @@ const CONFIG = {
   const raiz = document.getElementById('invitacion');
 
   /* ── Lectura de la URL ──
-     Formato corto: ?Nombre&Empresa&Año   →   ?Mar!ia+Rojas&Vidrios+Sur+!3&22
+     Formato corto: ?Nombre_Empresa_Año   →   ?Mar!ia+Rojas_Vidrios+Sur+!3_22
      El espacio viaja como "+", el año con 2 cifras y lo demás con códigos "!x" de 2 caracteres.
+     Va todo en un solo bloque para que los acortadores de enlaces no lo alteren.
      Cualquier otro símbolo usa la codificación estándar %XX. */
   const CODIGOS = {
     a: 'á', e: 'é', i: 'í', o: 'ó', u: 'ú', n: 'ñ', w: 'ü',
     A: 'Á', E: 'É', I: 'Í', O: 'Ó', U: 'Ú', N: 'Ñ', W: 'Ü',
-    y: '&', 1: '!', 2: 'E.I.R.L.', 3: 'S.A.C.', 4: 'S.R.L.', 5: 'S.A.'
+    y: '&', g: '_', 1: '!', 2: 'E.I.R.L.', 3: 'S.A.C.', 4: 'S.R.L.', 5: 'S.A.'
   };
   const estandar = t => {
     t = t.replace(/\+/g, ' ');
     try { return decodeURIComponent(t); } catch (e) { return t; }
   };
-  const leer = t => estandar(t || '').replace(/!(.)/g, (m, c) => CODIGOS[c] || m).trim();
+  const leer = t => (t || '').replace(/!(.)/g, (m, c) => CODIGOS[c] || m).trim();
   const anioDelEvento = parseInt(CONFIG.evento.anio, 10);
   const anioCompleto = t => {
     if (/^\d{4}$/.test(t)) return t;
@@ -240,12 +241,19 @@ const CONFIG = {
     return String(n + (n <= anioDelEvento % 100 ? 2000 : 1900));   // 22 → 2022, 98 → 1998
   };
   const consulta = location.search.slice(1), url = {};
-  if (/(^|&)(nombre|empresa|desde)=/i.test(consulta)) {            // enlaces largos ya enviados
+  if (/(^|&)(nombre|empresa|desde)=[^&]/i.test(consulta)) {            // enlaces largos ya enviados
     const q = new URLSearchParams(consulta);
     ['nombre', 'empresa', 'desde'].forEach(k => { url[k] = (q.get(k) || '').trim(); });
   } else {
-    const [nombre, empresa, desde] = consulta.split('&');
-    Object.assign(url, { nombre: leer(nombre), empresa: leer(empresa), desde: leer(desde) });
+    // Los acortadores suelen agregar "=" al final de cada parte: se descarta
+    const partes = consulta.split('&').map(t => estandar(t.replace(/=$/, '')).trim());
+    let tres = partes.map(t => t.match(/^([^_]*)_([^_]*)_(\d{1,4})$/)).find(Boolean);
+    if (tres) tres = tres.slice(1);
+    else {                                                         // enlaces ?Nombre&Empresa&Año ya enviados
+      tres = partes.slice(0, 3);
+      if (tres.length === 3 && /^\d{1,4}$/.test(tres[0])) tres.push(tres.shift());
+    }
+    ['nombre', 'empresa', 'desde'].forEach((k, n) => { url[k] = leer(tres[n]); });
   }
   url.desde = anioCompleto(url.desde);
   const hayDatos = url.nombre || url.empresa || url.desde;

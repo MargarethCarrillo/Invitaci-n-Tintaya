@@ -17,7 +17,7 @@ Publicada en: https://margarethcarrillo.github.io/Invitaci-n-Tintaya/
 ## Formato del enlace
 
 ```
-https://margarethcarrillo.github.io/Invitaci-n-Tintaya/?NOMBRE&EMPRESA&AÑO
+https://margarethcarrillo.github.io/Invitaci-n-Tintaya/?NOMBRE_EMPRESA_AÑO
 ```
 
 Son tres datos, siempre en ese orden y sin nombres de parámetros. El Excel los genera solo.
@@ -27,7 +27,7 @@ Son tres datos, siempre en ese orden y sin nombres de parámetros. El Excel los 
 | Espacio | `+` |
 | á é í ó ú ñ ü | `!a` `!e` `!i` `!o` `!u` `!n` `!w` |
 | Á É Í Ó Ú Ñ Ü | `!A` `!E` `!I` `!O` `!U` `!N` `!W` |
-| `&` y `!` | `!y` y `!1` |
+| `&`, `_` y `!` | `!y`, `!g` y `!1` |
 | E.I.R.L., S.A.C., S.R.L., S.A. | `!2`, `!3`, `!4`, `!5` |
 | Año | 2 cifras: `22` = 2022, `98` = 1998. `0` = sin año |
 | Otros símbolos | Codificación estándar `%XX` |
@@ -35,12 +35,13 @@ Son tres datos, siempre en ese orden y sin nombres de parámetros. El Excel los 
 **Ejemplo:** Miguel Rosas Valdivia, Importaciones y Servicios San Isidro E.I.R.L., desde 2022
 
 ```
-https://margarethcarrillo.github.io/Invitaci-n-Tintaya/?Miguel+Rosas+Valdivia&Importaciones+y+Servicios+San+Isidro+!2&22
+https://margarethcarrillo.github.io/Invitaci-n-Tintaya/?Miguel+Rosas+Valdivia&Importaciones+y+Servicios+San+Isidro+!2_22
 ```
 
 - Los años juntos se calculan: 2026 menos el año de inicio.
 - Sin empresa o sin año, ese dato se oculta. Sin ningún dato, se muestran guiones y `0`.
-- Los enlaces largos anteriores (`?nombre=…&empresa=…&desde=…`) siguen abriendo.
+- Funciona también con acortadores que reescriben la URL. Si usas uno, pon su dirección en la pestaña Configuración del Excel.
+- Los enlaces anteriores (`?Nombre&Empresa&Año` y `?nombre=…&empresa=…&desde=…`) siguen abriendo.
 
 ## Configuración
 
