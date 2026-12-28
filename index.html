@@ -9,17 +9,14 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#eef3f7">
 
-<!-- ╔══════════════════════════════════════════════════════════════════╗
-     ║ PASO 1. Vista previa de WhatsApp                                 ║
-     ║ Reemplaza https://TU-USUARIO.github.io/TU-REPOSITORIO por la     ║
-     ║ dirección real (aparece 2 veces). WhatsApp exige la URL completa.║
-     ╚══════════════════════════════════════════════════════════════════╝ -->
-<meta property="og:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/assets/og-logo.jpg">
-<meta name="twitter:image" content="https://TU-USUARIO.github.io/TU-REPOSITORIO/assets/og-logo.jpg">
+<!-- Vista previa de WhatsApp: necesita la dirección completa. Si cambias de usuario,
+     repositorio o dominio, actualízala en estas dos líneas. -->
+<meta property="og:image" content="https://margarethcarrillo.github.io/Invitaci-n-Tintaya/assets/preview.jpg">
+<meta name="twitter:image" content="https://margarethcarrillo.github.io/Invitaci-n-Tintaya/assets/preview.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logo de TINTAYA Vidrios y Aluminios">
+<meta property="og:image:alt" content="Inauguración 2027: nueva sede de TINTAYA Vidrios y Aluminios">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_PE">
 <meta property="og:site_name" content="TINTAYA Vidrios y Aluminios">
@@ -75,12 +72,12 @@ body{background:#dfe7ee;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color
 .celeste{color:var(--celeste)}
 .may{text-transform:uppercase}
 .linea{height:max(1px,calc(3*var(--u)));background:var(--linea);left:calc(119*var(--u));width:calc(662*var(--u));transform-origin:center}
-.vertical{width:max(1px,calc(3*var(--u)));height:calc(220*var(--u));left:calc(448.5*var(--u));top:calc(867*var(--u));background:var(--linea)}
 .titular{color:var(--titulo)}
 .titular svg{display:block;width:100%;height:auto;overflow:visible}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 .boton{left:calc(251.5*var(--u));top:calc(1356.5*var(--u));width:calc(397*var(--u));height:calc(131*var(--u));border:0;border-radius:calc(28*var(--u));background:var(--guinda);color:#fff;font:400 calc(33*var(--u))/1 Montserrat,"Segoe UI",Arial,sans-serif;letter-spacing:-.018em;display:flex;align-items:center;justify-content:center;padding-bottom:calc(5*var(--u));text-decoration:none;cursor:pointer;overflow:hidden}
+.flecha{flex:none;width:calc(27*var(--u));height:auto;margin:calc(4*var(--u)) 0 0 calc(13*var(--u));fill:none;stroke:currentColor;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}
 .boton::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-45%;width:28%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transform:skewX(-18deg);opacity:0}
 .activa .boton::after{animation:brillo 4.5s 1.8s infinite}
 @keyframes brillo{0%{left:-45%;opacity:1}22%{left:125%;opacity:1}23%,100%{left:125%;opacity:0}}
@@ -92,11 +89,7 @@ body{background:#dfe7ee;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color
 .panel{left:calc(95*var(--u));top:calc(458*var(--u));width:calc(711*var(--u));height:calc(225*var(--u));border-radius:calc(38*var(--u));background:var(--azul-panel);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(10*var(--u));padding:calc(1*var(--u)) calc(40*var(--u)) 0;text-align:center}
 .panel .nombre{--k:1;font-size:calc(43*var(--k)*var(--u));font-weight:700;line-height:1.219;white-space:nowrap;letter-spacing:.012em}
 .panel .empresa{--k:1;font-size:calc(25.2*var(--k)*var(--u));font-weight:400;line-height:1.375;letter-spacing:0;white-space:pre}
-.producto{--k:1;left:calc(110*var(--u));width:calc(680*var(--u));top:calc(1191.5*var(--u));font-size:calc(41.4*var(--k)*var(--u));line-height:1.15;font-weight:700;letter-spacing:-.024em;text-align:center;text-wrap:balance;color:var(--celeste)}
 [hidden]{display:none!important}
-.sin-vertical .vertical{display:none}
-.solo .dato{--x:450!important}
-.sin-datos .dato,.sin-datos .vertical,.sin-producto .fav{display:none}
 
 /* Pantalla 2 · Nueva sede */
 .c2{--azul:#033f61;--linea:#16456b;--titulo:#4390a0;--guinda:#890d17;color:var(--azul)}
@@ -112,8 +105,7 @@ body{background:#dfe7ee;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color
 .cara.vista .a{transform:translate3d(calc(-110*var(--u)),0,0)}
 .cara.activa .a{opacity:1;transform:none;transition:opacity .75s ease,transform .95s var(--suave),clip-path 1.2s var(--suave);transition-delay:calc(.1s + var(--i,0)*.07s)}
 .cara .linea.a,.cara.vista .linea.a{transform:scaleX(0)}
-.cara .vertical.a,.cara.vista .vertical.a{transform:scaleY(0)}
-.cara.activa .linea.a,.cara.activa .vertical.a{transform:none}
+.cara.activa .linea.a{transform:none}
 .cara .edificio.a{transform:translate3d(0,calc(70*var(--u)),0) scale(.97);clip-path:inset(100% 0 0 0)}
 .cara.vista .edificio.a{transform:translate3d(calc(-110*var(--u)),0,0);clip-path:inset(0)}
 .cara.activa .edificio.a{transform:none;clip-path:inset(0)}
@@ -149,18 +141,14 @@ body{background:#dfe7ee;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color
     <p class="t a" style="--b:752;--i:2">Tu confianza ha sido parte de</p>
     <p class="t n a" style="--b:793;--i:2">nuestro crecimiento</p>
 
-    <p class="t n a dato d-anios celeste" style="--b:954.5;--s:95;--x:312;--i:3;letter-spacing:-.045em" data-cuenta="anios"></p>
-    <p class="t n a dato d-anios" style="--b:1018;--s:24.5;--x:315;--i:4;letter-spacing:-.018em" data-v="etiquetaAnios"></p>
-    <p class="t a dato d-anios" style="--b:1051.5;--s:24.8;--x:315;--i:4;letter-spacing:-.025em" data-v="desdeTexto"></p>
-    <div class="vertical a" style="--i:3"></div>
-    <p class="t n a dato d-pedidos celeste" style="--b:954.5;--s:95;--x:576;--i:4;letter-spacing:-.045em" data-cuenta="pedidos"></p>
-    <p class="t n a dato d-pedidos" style="--b:1018;--s:24.5;--x:579;--i:5;letter-spacing:-.018em" data-v="etiquetaPedidos"></p>
-    <p class="t a dato d-pedidos" style="--b:1051.5;--s:24.8;--x:579;--i:5;letter-spacing:-.025em" data-v="etiquetaRealizados"></p>
+    <p class="t n a d-anios celeste" style="--b:948.5;--s:150;--x:450.5;--i:3;letter-spacing:0" data-cuenta="anios"></p>
+    <p class="t n a d-anios" style="--b:1020.7;--s:33;--i:4;letter-spacing:-.018em" data-v="etiquetaAnios"></p>
+    <p class="t a d-anios" style="--b:1062.5;--s:33;--x:451;--i:4;letter-spacing:-.022em" data-v="desdeTexto"></p>
 
-    <div class="linea a" style="top:calc(1120*var(--u));--i:5"></div>
-    <p class="t a fav" style="--b:1184.8;--i:6" data-v="etiquetaProducto"></p>
-    <p class="producto may a fav" style="--i:6" data-v="producto"></p>
-    <button class="boton a" type="button" data-ir="1" style="--i:8">Una nueva sede</button>
+    <div class="linea a" style="top:calc(1117*var(--u));--i:5"></div>
+    <p class="t a" style="--b:1183;--s:33;--x:449;--i:6;letter-spacing:-.017em">VIDRIO • ALUMINIO • ACCESORIOS</p>
+    <p class="t n a celeste" style="--b:1279.7;--s:44.7;--i:7;letter-spacing:-.02em">¡SEGUIMOS CRECIENDO!</p>
+    <button class="boton a" type="button" data-ir="1" style="--i:8">Una nueva sede<svg class="flecha" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><path d="M1.5 11H26M17 2l9 9-9 9"/></svg></button>
   </section>
 
   <!-- ═════ Pantalla 2: nueva sede ═════ -->
@@ -173,7 +161,7 @@ body{background:#dfe7ee;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color
     <div class="linea a" style="top:calc(1203.5*var(--u));--i:6"></div>
     <p class="t n a" style="--b:1263;--i:7">Gracias por confiar en nosotros</p>
     <p class="t a" style="--b:1305;--i:7">este nuevo comienzo también es tuyo</p>
-    <button class="boton a" type="button" data-ir="2" style="--i:9">Celebremos juntos</button>
+    <button class="boton a" type="button" data-ir="2" style="--i:9">Celebremos juntos<svg class="flecha" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><path d="M1.5 11H26M17 2l9 9-9 9"/></svg></button>
   </section>
 
   <!-- ═════ Pantalla 3: invitación y confirmación ═════ -->
@@ -195,23 +183,23 @@ body{background:#dfe7ee;font-family:Montserrat,"Segoe UI",Arial,sans-serif;color
     <div class="linea a" style="top:calc(1136*var(--u));left:calc(117*var(--u));--i:7"></div>
     <p class="t a" style="--b:1202.3;--x:446;--i:7">Gracias por ser parte de nuestra historia</p>
     <p class="t a" style="--b:1273.6;--x:446;--i:8">Si es <b>TINTAYA</b> es calidad</p>
-    <a class="boton a" id="confirmar" href="https://wa.me/" target="_blank" rel="noopener noreferrer" style="--i:9">Confirmar asistencia</a>
+    <a class="boton a" id="confirmar" href="https://wa.me/" target="_blank" rel="noopener noreferrer" style="--i:9">Confirmar asistencia<svg class="flecha" viewBox="0 0 28 22" aria-hidden="true" focusable="false"><path d="M1.5 11H26M17 2l9 9-9 9"/></svg></a>
   </section>
   <div class="reflejo" id="reflejo" aria-hidden="true"><i></i></div>
 </main>
 
 <script>
 /* ╔══════════════════════════════════════════════════════════════════╗
-   ║ PASO 2. Configuración general                                    ║
+   ║ Configuración general                                            ║
    ╚══════════════════════════════════════════════════════════════════╝ */
 const CONFIG = {
   // Número que recibe las confirmaciones, con código de país. Ej.: '51987654321'
-  whatsapp: '',
+  whatsapp: '51959182730',
 
   // Mensaje de confirmación. Lo escrito entre [ ] se omite si falta el dato.
   mensaje: '¡Hola! Confirmo mi asistencia a la ceremonia de inauguración de la nueva sede de TINTAYA.\n[\nNombre: *{nombre}*][\nEmpresa: *{empresa}*]\nFecha: {fecha}\nHora: {hora}\nLugar: {lugar}',
 
-  // Datos del evento (también se pueden cambiar por URL)
+  // Datos del evento
   evento: {
     fecha: 'Sábado 09 de enero',
     hora: '4:00 PM.',
@@ -220,15 +208,8 @@ const CONFIG = {
     inauguracion: '2027'
   },
 
-  // Se muestra cuando el enlace no trae ningún dato del cliente
-  vacio: {
-    nombre: '----------',
-    empresa: '----------',
-    desde: '0',
-    anios: '0',
-    pedidos: '0',
-    producto: '----------'
-  },
+  // Se muestra cuando el enlace no trae ningún dato
+  vacio: { nombre: '----------', empresa: '----------', desde: '0' },
   sinNombre: '----------'
 };
 
@@ -237,23 +218,42 @@ const CONFIG = {
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const raiz = document.getElementById('invitacion');
 
-  /* ── Lectura de la URL ── */
-  const llano = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  const ALIAS = { ano: 'anio', anos: 'anios', productos: 'producto', cliente: 'nombre', telefono: 'wa', whatsapp: 'wa' };
-  const url = {};
-  new URLSearchParams(location.search).forEach((v, k) => {
-    k = llano(k).trim(); k = ALIAS[k] || k;
-    v = v.trim();
-    if (v) url[k] = v;
-  });
-  const personales = ['nombre', 'empresa', 'desde', 'anios', 'pedidos', 'producto'];
-  const base = personales.some(k => url[k]) ? {} : CONFIG.vacio;
-  const d = { ...CONFIG.evento, ...base, ...url };
+  /* ── Lectura de la URL ──
+     Formato corto: ?Nombre&Empresa&Año   →   ?Mar!ia+Rojas&Vidrios+Sur+!3&22
+     El espacio viaja como "+", el año con 2 cifras y lo demás con códigos "!x" de 2 caracteres.
+     Cualquier otro símbolo usa la codificación estándar %XX. */
+  const CODIGOS = {
+    a: 'á', e: 'é', i: 'í', o: 'ó', u: 'ú', n: 'ñ', w: 'ü',
+    A: 'Á', E: 'É', I: 'Í', O: 'Ó', U: 'Ú', N: 'Ñ', W: 'Ü',
+    y: '&', 1: '!', 2: 'E.I.R.L.', 3: 'S.A.C.', 4: 'S.R.L.', 5: 'S.A.'
+  };
+  const estandar = t => {
+    t = t.replace(/\+/g, ' ');
+    try { return decodeURIComponent(t); } catch (e) { return t; }
+  };
+  const leer = t => estandar(t || '').replace(/!(.)/g, (m, c) => CODIGOS[c] || m).trim();
+  const anioDelEvento = parseInt(CONFIG.evento.anio, 10);
+  const anioCompleto = t => {
+    if (/^\d{4}$/.test(t)) return t;
+    if (!/^\d{2}$/.test(t)) return '';      // "0" o vacío: sin año
+    const n = +t;
+    return String(n + (n <= anioDelEvento % 100 ? 2000 : 1900));   // 22 → 2022, 98 → 1998
+  };
+  const consulta = location.search.slice(1), url = {};
+  if (/(^|&)(nombre|empresa|desde)=/i.test(consulta)) {            // enlaces largos ya enviados
+    const q = new URLSearchParams(consulta);
+    ['nombre', 'empresa', 'desde'].forEach(k => { url[k] = (q.get(k) || '').trim(); });
+  } else {
+    const [nombre, empresa, desde] = consulta.split('&');
+    Object.assign(url, { nombre: leer(nombre), empresa: leer(empresa), desde: leer(desde) });
+  }
+  url.desde = anioCompleto(url.desde);
+  const hayDatos = url.nombre || url.empresa || url.desde;
+  const d = { ...CONFIG.evento, ...(hayDatos ? url : CONFIG.vacio) };
 
-  const anio = parseInt(d.anio, 10), desde = parseInt(d.desde, 10);
-  if (!d.anios && desde && anio >= desde) d.anios = String(Math.max(1, anio - desde));
+  const desde = parseInt(d.desde, 10);
+  d.anios = desde ? String(Math.max(1, anioDelEvento - desde)) : hayDatos ? '' : '0';
   d.nombre = d.nombre || CONFIG.sinNombre;
-  const uno = v => String(v).trim() === '1';
   const lineas = (d.empresa || '').split('|').map(s => s.trim()).filter(Boolean);
   // Empresa en dos líneas (la primera más larga), salvo que el enlace marque el corte con "|"
   let enPanel = lineas;
@@ -264,40 +264,28 @@ const CONFIG = {
       if (a.length >= b.length) { enPanel = [a, b]; break; }
     }
   }
-  const productos = (d.producto || '').split(/[,|]/).map(s => s.trim()).filter(Boolean);
 
   const v = {
     anio: d.anio, nombre: d.nombre,
     empresa: lineas.join(' '), empresaLineas: enPanel.join('\n'),
-    etiquetaAnios: uno(d.anios) ? 'año juntos' : 'años juntos',
+    etiquetaAnios: d.anios === '1' ? 'año juntos' : 'años juntos',
     desdeTexto: d.desde ? 'Desde ' + d.desde : '',
-    etiquetaPedidos: uno(d.pedidos) ? 'pedido' : 'pedidos',
-    etiquetaRealizados: uno(d.pedidos) ? 'realizado' : 'realizados',
-    etiquetaProducto: productos.length > 1 ? 'Tus productos favoritos' : 'Tu producto favorito',
-    producto: productos.map(p => p.length < 26 ? p.replace(/ /g, '\u00a0') : p).join(', '),
     anioInauguracion: d.inauguracion, fecha: d.fecha, hora: d.hora, lugar: d.lugar
   };
   $$('[data-v]').forEach(e => { e.textContent = v[e.dataset.v] || ''; });
   $$('[data-cuenta]').forEach(e => { e.textContent = d[e.dataset.cuenta] || ''; });
 
-  /* Si falta un dato, su bloque se oculta y el resto se vuelve a centrar */
-  const c1 = raiz.querySelector('.c1');
+  /* Sin año de inicio, el bloque de años se oculta */
   $$('.d-anios').forEach(e => { e.hidden = !d.anios; });
-  $$('.d-pedidos').forEach(e => { e.hidden = !d.pedidos; });
-  if (!d.anios || !d.pedidos) c1.classList.add('solo', 'sin-vertical');
-  if (!d.anios && !d.pedidos) c1.classList.add('sin-datos');
-  if (!productos.length) c1.classList.add('sin-producto');
 
   /* ── WhatsApp ── */
-  let numero = (url.wa || CONFIG.whatsapp).replace(/\D/g, '');
-  if (/^9\d{8}$/.test(numero)) numero = '51' + numero;           // celular peruano sin código de país
+  const numero = CONFIG.whatsapp.replace(/\D/g, '');
   // Los guiones y ceros de relleno no se envían en el mensaje
-  const datos = { ...CONFIG.evento, ...url, desde: url.desde, anios: url.anios || (url.desde && d.anios), empresa: url.empresa && v.empresa, producto: url.producto && productos.join(', '), fecha: d.fecha, hora: d.hora.replace(/\.$/, '') };
-  const poner = t => t.replace(/\{(\w+)\}/g, (_, k) => datos[llano(k)] || '');
-  const mensaje = poner((url.mensaje || CONFIG.mensaje)
-    .replace(/\[([^\[\]]*)\]/g, (_, t) => [...t.matchAll(/\{(\w+)\}/g)].every(m => datos[llano(m[1])]) ? t : ''));
+  const datos = { ...CONFIG.evento, ...url, empresa: url.empresa && v.empresa, hora: d.hora.replace(/\.$/, '') };
+  const poner = t => t.replace(/\{(\w+)\}/g, (_, k) => datos[k] || '');
+  const mensaje = poner(CONFIG.mensaje
+    .replace(/\[([^\[\]]*)\]/g, (_, t) => [...t.matchAll(/\{(\w+)\}/g)].every(m => datos[m[1]]) ? t : ''));
   document.getElementById('confirmar').href = 'https://wa.me/' + numero + '?text=' + encodeURIComponent(mensaje);
-  if (!numero) console.warn('Falta el número: complétalo en CONFIG.whatsapp o con ?wa=51987654321');
 
   /* ── Textos largos: se reducen hasta caber en su espacio ── */
   function ajustar() {
@@ -310,8 +298,6 @@ const CONFIG = {
     const bajar = (e, cabe) => { for (let k = 1; k >= .4; k -= .03) { e.style.setProperty('--k', k); if (cabe()) return; } };
     const emp = raiz.querySelector('.panel .empresa');
     bajar(emp, () => emp.offsetHeight <= 72 * u && emp.offsetWidth <= 640 * u);
-    const pro = raiz.querySelector('.producto');
-    bajar(pro, () => pro.offsetHeight <= 100 * u && pro.scrollWidth <= pro.offsetWidth + 1);
     const e2 = raiz.querySelector('.empresa2'), s2 = e2.firstElementChild;
     e2.classList.remove('dos'); e2.style.setProperty('--k', 1);
     const k = 735 * u / s2.offsetWidth;
