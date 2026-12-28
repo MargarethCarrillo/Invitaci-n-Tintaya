@@ -38,7 +38,7 @@ Son tres datos, siempre en ese orden y sin nombres de parámetros. El Excel los 
 https://margarethcarrillo.github.io/Invitaci-n-Tintaya/?Miguel+Rosas+Valdivia&Importaciones+y+Servicios+San+Isidro+!2_22
 ```
 
-- Los años juntos se calculan: 2026 menos el año de inicio.
+- Los años juntos se calculan contando también el año de inicio: desde 2024 son 3 (2024, 2025 y 2026).
 - Sin empresa o sin año, ese dato se oculta. Sin ningún dato, se muestran guiones y `0`.
 - Funciona también con acortadores que reescriben la URL. Si usas uno, pon su dirección en la pestaña Configuración del Excel.
 - Los enlaces anteriores (`?Nombre&Empresa&Año` y `?nombre=…&empresa=…&desde=…`) siguen abriendo.

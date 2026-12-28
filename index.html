@@ -260,7 +260,8 @@ const CONFIG = {
   const d = { ...CONFIG.evento, ...(hayDatos ? url : CONFIG.vacio) };
 
   const desde = parseInt(d.desde, 10);
-  d.anios = desde ? String(Math.max(1, anioDelEvento - desde)) : hayDatos ? '' : '0';
+  // Se cuenta también el año de inicio: 2024, 2025 y 2026 son 3 años
+  d.anios = desde ? String(Math.max(1, anioDelEvento - desde + 1)) : hayDatos ? '' : '0';
   d.nombre = d.nombre || CONFIG.sinNombre;
   const lineas = (d.empresa || '').split('|').map(s => s.trim()).filter(Boolean);
   // Empresa en dos líneas (la primera más larga), salvo que el enlace marque el corte con "|"
